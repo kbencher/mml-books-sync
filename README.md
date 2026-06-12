@@ -1,10 +1,8 @@
-# CFO Dashboard
+# MML Books Sync
 
-Internal fractional-CFO agent that pulls QuickBooks Online (QBO) data into
-client-specific Google Sheets dashboards. Read-only on QBO; writes only to
-each engaging client's own Sheets workbook.
-
-Operated by **Moon Mountain Labs**.
+Internal QuickBooks Online → Google Sheets sync that powers the
+fractional-CFO dashboards delivered to Moon Mountain Labs clients.
+Read-only on QBO; writes only to each engaging client's own Sheets workbook.
 
 ## Architecture
 
