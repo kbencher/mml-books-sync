@@ -1,0 +1,23 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Per-client OAuth refresh tokens
+.tokens/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor swap/backup files
+*.swp
+*.bak
+*~
